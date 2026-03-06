@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <rect x="8" y="8" width="344" height="624" rx="8" ry="8" fill="#fff" stroke="#bdbdbd"/>
+  <rect x="8" y="16" width="344" height="48" fill="#efefef" stroke="#bdbdbd"/>
+  <text x="180" y="48" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Centros de Reciclaje</text>
+
+  <!-- Search bar -->
+  <rect x="20" y="76" width="320" height="36" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="36" y="100" font-family="Arial" font-size="12" fill="#999">Buscar centro o dirección</text>
+
+  <!-- Map placeholder -->
+  <rect x="20" y="120" width="320" height="200" fill="#efefef" stroke="#9e9e9e"/>
+  <text x="180" y="220" font-family="Arial" font-size="18" fill="#555" text-anchor="middle">Mapa</text>
+
+  <!-- Lista de centros -->
+  <text x="24" y="340" font-family="Arial" font-size="13" fill="#333">Centros cercanos</text>
+
+  <!-- Centro 1 -->
+  <rect x="20" y="356" width="320" height="72" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="36" y="378" font-family="Arial" font-size="13" fill="#222">Centro Verde A</text>
+  <text x="36" y="396" font-family="Arial" font-size="11" fill="#555">Av. Ejemplo 123, Barrio</text>
+  <rect x="240" y="382" width="76" height="28" fill="#ffffff" stroke="#9e9e9e"/>
+  <text x="278" y="402" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Ver detalles</text>
+
+  <!-- Centro 2 -->
+  <rect x="20" y="436" width="320" height="72" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="36" y="458" font-family="Arial" font-size="13" fill="#222">Punto Reciclaje B</text>
+  <text x="36" y="476" font-family="Arial" font-size="11" fill="#555">Calle Falsa 456</text>
+  <rect x="240" y="462" width="76" height="28" fill="#ffffff" stroke="#9e9e9e"/>
+  <text x="278" y="482" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Ver detalles</text>
+
+  <!-- Bottom nav -->
+  <rect x="8" y="556" width="344" height="72" fill="#efefef" stroke="#bdbdbd"/>
+  <text x="54" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Inicio</text>
+  <text x="132" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Centros</text>
+  <text x="210" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Recolección</text>
+  <text x="288" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Perfil</text>
+</svg>

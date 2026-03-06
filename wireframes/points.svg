@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <rect x="8" y="8" width="344" height="624" rx="8" ry="8" fill="#fff" stroke="#bdbdbd"/>
+  <rect x="8" y="16" width="344" height="48" fill="#efefef" stroke="#bdbdbd"/>
+  <text x="180" y="48" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Sistema de Puntos</text>
+
+  <rect x="24" y="80" width="312" height="120" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="180" y="130" font-family="Arial" font-size="36" fill="#333" text-anchor="middle">1,240</text>
+  <text x="180" y="150" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">Puntos acumulados</text>
+
+  <text x="24" y="220" font-family="Arial" font-size="13" fill="#333">Historial de actividades</text>
+
+  <rect x="24" y="236" width="312" height="64" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="36" y="258" font-family="Arial" font-size="12" fill="#222">Plástico — 02 mar 2026</text>
+  <text x="36" y="278" font-family="Arial" font-size="12" fill="#666">+ 50 puntos</text>
+
+  <rect x="24" y="308" width="312" height="64" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="36" y="330" font-family="Arial" font-size="12" fill="#222">Papel — 15 feb 2026</text>
+  <text x="36" y="350" font-family="Arial" font-size="12" fill="#666">+ 30 puntos</text>
+
+  <rect x="24" y="380" width="312" height="44" fill="#efefef" stroke="#9e9e9e"/>
+  <text x="180" y="408" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Canjear puntos</text>
+
+  <!-- Bottom nav -->
+  <rect x="8" y="556" width="344" height="72" fill="#efefef" stroke="#bdbdbd"/>
+  <text x="54" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Inicio</text>
+  <text x="132" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Centros</text>
+  <text x="210" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Recolección</text>
+  <text x="288" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Perfil</text>
+</svg>

@@ -1,0 +1,23 @@
+.wireframeCard {
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 16px;
+}
+
+.wireframeCard__header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.wireframeCard__header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.wireframeCard__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

@@ -1,0 +1,392 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+  background: #ffffff;
+}
+
+.appHeader {
+  padding: 20px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+  text-align: center;
+}
+
+.appHeader h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: rgba(0, 0, 0, 0.65);
+  font-size: 0.95rem;
+}
+
+.mainContent {
+  flex: 1;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 18px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bottomNav {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 12px 16px 18px;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.authForm h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.authForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+}
+
+.authForm input {
+  padding: 10px 12px;
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.9);
+  color: #111;
+}
+
+.authForm input:focus {
+  outline: none;
+  border-color: rgba(0, 0, 0, 0.5);
+}
+
+.button {
+  padding: 12px 14px;
+  border: 1px dashed rgba(0, 0, 0, 0.28);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.button:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.button.primary {
+  border-style: solid;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.wireframeButton {
+  padding: 12px 14px;
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  text-align: center;
+}
+
+.wireframeButton.secondary {
+  border-style: solid;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.wireframeButton:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.wireframeCenter {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wireframeBlock.big {
+  padding: 22px;
+}
+
+.wireframeBlockTitle {
+  font-size: 0.95rem;
+  color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 6px;
+}
+
+.wireframeBlockValue {
+  font-size: 2.25rem;
+  letter-spacing: 0.5px;
+}
+
+.authSwitch {
+  margin: 0;
+  font-size: 0.88rem;
+  color: rgba(0, 0, 0, 0.65);
+  text-align: center;
+}
+
+.wireframeLinkContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.wireframeLink {
+  background: none;
+  border: none;
+  padding: 0;
+  color: rgba(0, 0, 0, 0.7);
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.wireframeLink:hover {
+  color: rgba(0, 0, 0, 0.9);
+}
+
+.authSwitch button {
+  border: none;
+  background: transparent;
+  color: rgba(0, 0, 0, 0.85);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.authSwitch button:hover {
+  text-decoration: underline;
+}
+
+.wireframeCard {
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 16px;
+}
+
+.wireframeCard__header {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.wireframeCard__header h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.wireframeCard__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wireframeBlock {
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px dashed rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: rgba(0, 0, 0, 0.75);
+  font-weight: 600;
+  min-height: auto;
+}
+
+.wireframeBlock span,
+.wireframeBlock div {
+  width: 100%;
+}
+
+@media (max-width: 420px) {
+  .wireframeBlock {
+    padding: 10px;
+    gap: 6px;
+    font-size: 0.92rem;
+  }
+
+  .wireframeButtonRow {
+    flex-direction: column;
+  }
+
+  .wireframeButton {
+    height: 40px;
+    padding: 10px 12px;
+  }
+
+  .wireframeMap iframe {
+    height: 200px;
+  }
+}
+
+
+.wireframeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 420px) {
+  .mainContent {
+    padding: 14px 12px 12px;
+  }
+
+  .wireframeGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wireframeForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wireframeField {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wireframeLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.9rem;
+}
+
+.wireframeInput {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  height: 40px;
+}
+
+.wireframeInput:focus {
+  outline: none;
+  border-color: rgba(0, 0, 0, 0.45);
+}
+
+.wireframeButton {
+  padding: 12px 14px;
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  color: rgba(0, 0, 0, 0.8);
+  width: 100%;
+  text-align: center;
+  height: 44px;
+}
+
+.wireframeButton.secondary {
+  border-style: solid;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.wireframeButton:hover {
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.wireframeItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.18);
+}
+
+.wireframeItem:last-child {
+  border-bottom: none;
+}
+
+.wireframeBlock.favorite {
+  border-color: rgba(0, 128, 0, 0.5);
+  background: rgba(220, 255, 220, 0.6);
+}
+
+.wireframeBlockHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.favoriteBadge {
+  font-size: 0.8rem;
+  color: rgba(0, 120, 0, 0.9);
+}
+
+.wireframeStatus {
+  margin: 10px 0 4px;
+  padding: 10px;
+  border: 1px dashed rgba(0, 0, 0, 0.18);
+  border-radius: 10px;
+  background: rgba(240, 240, 240, 0.7);
+  font-size: 0.9rem;
+}
+
+.wireframeMap {
+  margin: 10px 0 0;
+  padding: 10px;
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.wireframeMapHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.wireframeMapHeader .muted {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 0.85rem;
+}
+
+.wireframeButtonRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.wireframeList {
+  padding-left: 16px;
+  margin: 10px 0 0;
+  list-style: disc;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.muted {
+  color: rgba(0, 0, 0, 0.55);
+  font-size: 0.9rem;
+}

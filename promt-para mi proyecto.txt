@@ -1,0 +1,89 @@
+
+
+Crear un prototipo tipo wireframe en baja fidelidad para una aplicación móvil llamada “EcoRecicla”.
+
+IMPORTANTE:
+- El diseño debe ser únicamente wireframe.
+- Sin colores.
+- Sin imágenes.
+- Sin íconos decorativos.
+- Solo estructura en escala de grises.
+- Solo cajas, líneas, placeholders y texto.
+- Diseño simple y funcional.
+- Formato móvil vertical (Android).
+- Tamaño estándar aproximado 360x640px por pantalla.
+
+La aplicación es para fomentar el reciclaje comunitario.
+
+Debe incluir las siguientes pantallas claramente diferenciadas:
+
+1) Pantalla de Bienvenida / Login
+- Logo en formato placeholder (cuadro con texto “Logo”).
+- Botón “Iniciar Sesión”.
+- Botón “Registrarse”.
+- Campo correo.
+- Campo contraseña.
+- Enlace “¿Olvidaste tu contraseña?”.
+
+2) Pantalla de Registro de Usuario
+- Campo Nombre completo.
+- Campo Correo electrónico.
+- Campo Contraseña.
+- Campo Confirmar contraseña.
+- Selector de ubicación (campo de texto).
+- Botón “Crear Cuenta”.
+
+3) Pantalla Principal (Dashboard)
+- Barra superior con título “EcoRecicla”.
+- Sección resumen de puntos ecológicos (caja con número grande).
+- Botón “Programar Recolección”.
+- Botón “Centros de Reciclaje”.
+- Botón “Ver Estadísticas”.
+- Botón “Mi Perfil”.
+- Navegación inferior con 4 opciones (Inicio, Centros, Recolección, Perfil).
+
+4) Pantalla de Ubicación de Centros de Reciclaje
+- Barra de búsqueda.
+- Placeholder grande de mapa (rectángulo con texto “Mapa”).
+- Lista de centros debajo del mapa.
+  Cada centro debe mostrar:
+  - Nombre
+  - Dirección
+  - Botón “Ver detalles”.
+
+5) Pantalla de Programación de Recolección
+- Selector de tipo de material (Plástico, Papel, Vidrio, Electrónicos).
+- Selector de fecha.
+- Selector de hora.
+- Campo dirección.
+- Botón “Confirmar Recolección”.
+- Sección “Recolecciones Programadas” con lista simple.
+
+6) Pantalla de Sistema de Puntos Ecológicos
+- Total de puntos acumulados (número grande).
+- Historial de actividades (lista vertical).
+  Cada item:
+  - Tipo de reciclaje.
+  - Fecha.
+  - Puntos obtenidos.
+- Botón “Canjear puntos”.
+
+7) Pantalla de Estadísticas de Impacto Ambiental
+- Título “Impacto Ambiental”.
+- Gráfico placeholder tipo barra (rectángulos simples).
+- Indicadores numéricos:
+  - Kg reciclados.
+  - CO2 reducido.
+  - Árboles salvados.
+- Filtro por mes.
+
+8) Pantalla de Perfil
+- Placeholder foto de perfil (cuadro).
+- Nombre del usuario.
+- Correo.
+- Dirección.
+- Botón “Editar Perfil”.
+- Botón “Cerrar Sesión”.
+
+El diseño debe ser limpio, alineado, estructurado en bloques rectangulares y sin ningún estilo visual avanzado.
+Debe parecer un prototipo académico básico.

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <rect x="8" y="8" width="344" height="624" rx="8" ry="8" fill="#fff" stroke="#bdbdbd"/>
+  <rect x="8" y="16" width="344" height="48" fill="#efefef" stroke="#bdbdbd"/>
+  <text x="180" y="48" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Impacto Ambiental</text>
+
+  <!-- Filter mes -->
+  <text x="24" y="84" font-family="Arial" font-size="12" fill="#444">Filtro por mes</text>
+  <rect x="120" y="72" width="116" height="36" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="178" y="96" font-family="Arial" font-size="12" fill="#666" text-anchor="middle">Mar 2026</text>
+
+  <!-- Gráfico placeholder (barras simples) -->
+  <rect x="24" y="120" width="312" height="160" fill="#ffffff" stroke="#bdbdbd"/>
+  <!-- barras -->
+  <rect x="60" y="220" width="30" height="60" fill="#efefef" stroke="#bdbdbd"/>
+  <rect x="110" y="200" width="30" height="80" fill="#efefef" stroke="#bdbdbd"/>
+  <rect x="160" y="170" width="30" height="110" fill="#efefef" stroke="#bdbdbd"/>
+  <rect x="210" y="140" width="30" height="140" fill="#efefef" stroke="#bdbdbd"/>
+  <rect x="260" y="190" width="30" height="90" fill="#efefef" stroke="#bdbdbd"/>
+
+  <!-- Indicadores numéricos -->
+  <rect x="24" y="292" width="312" height="84" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="60" y="322" font-family="Arial" font-size="12" fill="#222">Kg reciclados</text>
+  <text x="60" y="344" font-family="Arial" font-size="18" fill="#333">1,250 kg</text>
+
+  <text x="180" y="322" font-family="Arial" font-size="12" fill="#222">CO2 reducido</text>
+  <text x="180" y="344" font-family="Arial" font-size="18" fill="#333">320 kg</text>
+
+  <text x="300" y="322" font-family="Arial" font-size="12" fill="#222" text-anchor="end">Árboles salvados</text>
+  <text x="300" y="344" font-family="Arial" font-size="18" fill="#333" text-anchor="end">15</text>
+
+  <!-- Bottom nav -->
+  <rect x="8" y="556" width="344" height="72" fill="#efefef" stroke="#bdbdbd"/>
+  <text x="54" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Inicio</text>
+  <text x="132" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Centros</text>
+  <text x="210" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Recolección</text>
+  <text x="288" y="596" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Perfil</text>
+</svg>

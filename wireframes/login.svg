@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640">
+  <rect x="8" y="8" width="344" height="624" rx="8" ry="8" fill="#ffffff" stroke="#bdbdbd"/>
+  <!-- Header / Logo -->
+  <rect x="40" y="28" width="280" height="80" fill="#efefef" stroke="#9e9e9e"/>
+  <text x="180" y="78" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#555" text-anchor="middle">Logo</text>
+
+  <!-- Form -->
+  <text x="36" y="140" font-family="Arial" font-size="12" fill="#444">Correo</text>
+  <rect x="36" y="148" width="288" height="38" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="44" y="174" font-family="Arial" font-size="12" fill="#999">ejemplo@correo.com</text>
+
+  <text x="36" y="200" font-family="Arial" font-size="12" fill="#444">Contraseña</text>
+  <rect x="36" y="208" width="288" height="38" fill="#fafafa" stroke="#bdbdbd"/>
+  <text x="44" y="234" font-family="Arial" font-size="12" fill="#999">********</text>
+
+  <!-- Forgot link -->
+  <text x="36" y="262" font-family="Arial" font-size="12" fill="#444" text-decoration="underline">¿Olvidaste tu contraseña?</text>
+
+  <!-- Buttons -->
+  <rect x="36" y="290" width="288" height="44" fill="#efefef" stroke="#9e9e9e"/>
+  <text x="180" y="320" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Iniciar Sesión</text>
+
+  <rect x="36" y="346" width="288" height="44" fill="#ffffff" stroke="#bdbdbd"/>
+  <text x="180" y="376" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Registrarse</text>
+
+  <!-- Footer note -->
+  <text x="180" y="600" font-family="Arial" font-size="11" fill="#777" text-anchor="middle">Prototipo wireframe — EcoRecicla</text>
+</svg>
